@@ -1,0 +1,621 @@
+{
+  "current": [
+    {
+      "category": "faculty",
+      "name": {"ja": "大島 義文", "en": "Yoshifumi Oshima"},
+      "role": {"ja": "教授", "en": "Professor"},
+      "research": {"ja": "電子顕微鏡とデータ科学によるナノ物性の探索", "en": "Exploring nanoscale material properties with electron microscopy and data science"},
+      "country": null,
+      "photo": "photos/yoshifumi-oshima.jpg"
+    },
+    {
+      "category": "faculty",
+      "name": {"ja": "麻生 浩平", "en": "Kohei Aso"},
+      "role": {"ja": "講師", "en": "Lecturer"},
+      "research": {"ja": "電子顕微鏡とデータ科学によるリチウムイオン電池のナノスケール観察", "en": "Nanoscale imaging of lithium-ion batteries with electron microscopy and data science"},
+      "country": null,
+      "photo": "photos/kohei-aso.jpg"
+    },
+    {
+      "category": "researchers",
+      "name": {"ja": "LIU, Jiaming（刘佳明）", "en": "LIU, Jiaming"},
+      "role": {"ja": "研究員", "en": "Researcher"},
+      "research": {"ja": "顕微ナノ力学計測による金ナノ接点の弾性・塑性応答の解析", "en": "Microscopic nanomechanical measurement of elastic and plastic responses in gold nanocontacts"},
+      "country": "CN",
+      "photo": null
+    },
+    {
+      "category": "doctoral",
+      "name": {"ja": "西田 勇希", "en": "Yuki Nishita"},
+      "role": {"ja": "博士後期課程3年", "en": "Doctoral student, year 3"},
+      "research": {"ja": "加熱によるメタチタン酸の構造相転移のTEM観察", "en": "TEM imaging of heat-induced structural phase transitions in metatitanic acid"},
+      "country": "JP",
+      "photo": null
+    },
+    {
+      "category": "doctoral",
+      "name": {"ja": "掛谷 尚史", "en": "Takafumi Kakeya"},
+      "role": {"ja": "博士後期課程2年", "en": "Doctoral student, year 2"},
+      "research": {"ja": "全固体モデル電池の電子顕微鏡観察による界面ナノイオニクスの解明", "en": "Electron microscopy of model all-solid-state batteries to study interfacial nanoionics"},
+      "country": "JP",
+      "photo": null
+    },
+    {
+      "category": "doctoral",
+      "name": {"ja": "中嶋 まい", "en": "Mai Nakashima"},
+      "role": {"ja": "博士後期課程2年", "en": "Doctoral student, year 2"},
+      "research": {"ja": "電子照射によるGaSeナノリボンのスイッチング動作の検証", "en": "Switching in GaSe nanoribbons under electron irradiation"},
+      "country": "JP",
+      "photo": null
+    },
+    {
+      "category": "doctoral",
+      "name": {"ja": "笹氣 綾人", "en": "Ryoto Sasaki"},
+      "role": {"ja": "博士後期課程2年", "en": "Doctoral student, year 2"},
+      "research": {"ja": "単一分子量子スイッチに向けたタングステン探針上のフラーレン吸着構造の解析", "en": "Fullerene adsorption on tungsten tips for single-molecule quantum switches"},
+      "country": "JP",
+      "photo": null
+    },
+    {
+      "category": "masters",
+      "name": {"ja": "ZHANG, Mengyuan", "en": "ZHANG, Mengyuan"},
+      "role": {"ja": "博士前期課程2年", "en": "Master’s student, year 2"},
+      "research": {"ja": "検討中", "en": "Under consideration"},
+      "country": "CN",
+      "photo": null
+    },
+    {
+      "category": "masters",
+      "name": {"ja": "中川 雄理", "en": "Yuri Nakagawa"},
+      "role": {"ja": "博士前期課程2年", "en": "Master’s student, year 2"},
+      "research": {"ja": "検討中", "en": "Under consideration"},
+      "country": "JP",
+      "photo": null
+    },
+    {
+      "category": "masters",
+      "name": {"ja": "野村 幸史", "en": "Yukifumi Nomura"},
+      "role": {"ja": "博士前期課程2年", "en": "Master’s student, year 2"},
+      "research": {"ja": "検討中", "en": "Under consideration"},
+      "country": "JP",
+      "photo": null
+    },
+    {
+      "category": "masters",
+      "name": {"ja": "RUSLI, Nur Rasyidah Binti", "en": "RUSLI, Nur Rasyidah Binti"},
+      "role": {"ja": "博士前期課程2年", "en": "Master’s student, year 2"},
+      "research": {"ja": "検討中", "en": "Under consideration"},
+      "country": "MY",
+      "photo": null
+    },
+    {
+      "category": "masters",
+      "name": {"ja": "VASUDEV, JANGI", "en": "VASUDEV, JANGI"},
+      "role": {"ja": "修士課程（IIT Gandhinagar協働教育プログラム）", "en": "Master’s student (IIT Gandhinagar Collaborative Education Program)"},
+      "research": {"ja": null, "en": null},
+      "country": "IN",
+      "photo": null
+    },
+    {
+      "category": "masters",
+      "name": {"ja": "安藤 健人", "en": "Kento Ando"},
+      "role": {"ja": "博士前期課程1年", "en": "Master’s student, year 1"},
+      "research": {"ja": "検討中", "en": "Under consideration"},
+      "country": "JP",
+      "photo": null
+    },
+    {
+      "category": "masters",
+      "name": {"ja": "坂井 優文", "en": "Masafumi Sakai"},
+      "role": {"ja": "博士前期課程1年", "en": "Master’s student, year 1"},
+      "research": {"ja": "検討中", "en": "Under consideration"},
+      "country": "JP",
+      "photo": null
+    },
+    {
+      "category": "masters",
+      "name": {"ja": "佐藤 虹斗", "en": "Nanato Sato"},
+      "role": {"ja": "博士前期課程1年", "en": "Master’s student, year 1"},
+      "research": {"ja": "検討中", "en": "Under consideration"},
+      "country": "JP",
+      "photo": null
+    },
+    {
+      "category": "masters",
+      "name": {"ja": "JIANG, Yaohua", "en": "JIANG, Yaohua"},
+      "role": {"ja": "博士前期課程1年", "en": "Master’s student, year 1"},
+      "research": {"ja": "検討中", "en": "Under consideration"},
+      "country": "CN",
+      "photo": null
+    },
+    {
+      "category": "masters",
+      "name": {"ja": "田中 駿平", "en": "Shunpei Tanaka"},
+      "role": {"ja": "博士前期課程1年", "en": "Master’s student, year 1"},
+      "research": {"ja": "検討中", "en": "Under consideration"},
+      "country": "JP",
+      "photo": null
+    },
+    {
+      "category": "masters",
+      "name": {"ja": "畠山 健", "en": "Takeru Hatakeyama"},
+      "role": {"ja": "博士前期課程1年", "en": "Master’s student, year 1"},
+      "research": {"ja": "検討中", "en": "Under consideration"},
+      "country": "JP",
+      "photo": null
+    },
+    {
+      "category": "masters",
+      "name": {"ja": "番野 碩文", "en": "Hirofumi Banno"},
+      "role": {"ja": "博士前期課程1年", "en": "Master’s student, year 1"},
+      "research": {"ja": "検討中", "en": "Under consideration"},
+      "country": "JP",
+      "photo": null
+    },
+    {
+      "category": "masters",
+      "name": {"ja": "LI, Yi", "en": "LI, Yi"},
+      "role": {"ja": "博士前期課程1年", "en": "Master’s student, year 1"},
+      "research": {"ja": "検討中", "en": "Under consideration"},
+      "country": "CN",
+      "photo": null
+    },
+    {
+      "category": "masters",
+      "name": {"ja": "ANBIYA, Muhammad Rofiq", "en": "ANBIYA, Muhammad Rofiq"},
+      "role": {"ja": "博士前期課程1年", "en": "Master’s student, year 1"},
+      "research": {"ja": "検討中", "en": "Under consideration"},
+      "country": "ID",
+      "photo": null
+    },
+    {
+      "category": "other",
+      "name": {"ja": "野沢 有香", "en": "Yuka Nozawa"},
+      "role": {"ja": "事務担当", "en": "Administrative staff"},
+      "research": {"ja": "該当なし", "en": "Not applicable"},
+      "country": null,
+      "photo": null
+    }
+  ],
+  "former": [
+    {
+      "category": "masters",
+      "name": {"ja": "CHEN, Yunfei", "en": "CHEN, Yunfei"},
+      "role": {"ja": "博士前期課程2年", "en": "Master’s student, year 2"},
+      "research": {"ja": null, "en": null},
+      "country": "CN",
+      "photo": null
+    },
+    {
+      "category": "masters",
+      "name": {"ja": "小澤 咲弥", "en": null},
+      "role": {"ja": "博士前期課程2年", "en": "Master’s student, year 2"},
+      "research": {"ja": null, "en": null},
+      "country": "JP",
+      "photo": null
+    },
+    {
+      "category": "masters",
+      "name": {"ja": "谷道 裕太", "en": null},
+      "role": {"ja": "博士前期課程2年", "en": "Master’s student, year 2"},
+      "research": {"ja": null, "en": null},
+      "country": "JP",
+      "photo": null
+    },
+    {
+      "category": "masters",
+      "name": {"ja": "土田 拓夢", "en": "Takumu Tsuchida"},
+      "role": {"ja": "博士前期課程2年", "en": "Master’s student, year 2"},
+      "research": {"ja": null, "en": null},
+      "country": "JP",
+      "photo": null
+    },
+    {
+      "category": "masters",
+      "name": {"ja": "LI, Zhuxuan", "en": "LI, Zhuxuan"},
+      "role": {"ja": "博士前期課程2年", "en": "Master’s student, year 2"},
+      "research": {"ja": null, "en": null},
+      "country": "CN",
+      "photo": null
+    },
+    {
+      "category": "doctoral",
+      "name": {"ja": "XU, Yuanzhe（徐圆喆）", "en": "XU, Yuanzhe"},
+      "role": {"ja": "博士課程修了", "en": "Doctoral alumnus"},
+      "research": {"ja": "金沢金箔の局所構造と形成機構の電子顕微鏡解析", "en": "Electron microscopy of the local structure and formation of Kanazawa gold leaf"},
+      "country": "CN",
+      "photo": null,
+      "period": "2020.04–2026.03"
+    },
+    {
+      "category": "doctoral",
+      "name": {"ja": "XIONG, Wei（熊伟）", "en": "XIONG, Wei"},
+      "role": {"ja": "博士課程修了", "en": "Doctoral alumnus"},
+      "research": {"ja": "多層MoS₂膜の破壊過程のその場TEM観察", "en": "In situ TEM of fracture in multilayer MoS₂ films"},
+      "country": "CN",
+      "photo": null,
+      "period": "2021.10–2026.03"
+    },
+    {
+      "category": "doctoral",
+      "name": {"ja": "LIU, Xiaopeng（刘晓鹏）", "en": "LIU, Xiaopeng"},
+      "role": {"ja": "博士課程修了", "en": "Doctoral alumnus"},
+      "research": {"ja": "EELSによるYBCOの酸素欠損サイトと転移温度の関係の解析", "en": "EELS study of oxygen vacancy sites and transition temperature in YBCO"},
+      "country": "CN",
+      "photo": null,
+      "period": "2022.10–2025.10"
+    },
+    {
+      "category": "doctoral",
+      "name": {"ja": "CHEN, Limi（陳 麗米）", "en": "CHEN, Limi"},
+      "role": {"ja": "博士課程修了", "en": "Doctoral alumnus"},
+      "research": {"ja": "MoS₂ナノリボンの伝導と電子照射によるゲート効果のその場TEM観察", "en": "In situ TEM of transport and electron-beam gating in MoS₂ nanoribbons"},
+      "country": "CN",
+      "photo": null,
+      "period": "2020.10–2025.10"
+    },
+    {
+      "category": "other",
+      "name": {"ja": "CHEN, Delu（陈得禄）", "en": "CHEN, Delu"},
+      "role": {"ja": "特別研究学生（鄭州大学・博士課程2年）", "en": "Special research student (Zhengzhou University, doctoral year 2)"},
+      "research": {"ja": null, "en": null},
+      "country": "CN",
+      "photo": null,
+      "period": "2024.08–2025.08"
+    },
+    {
+      "category": "other",
+      "name": {"ja": "YANG, Kemeng（杨轲萌）", "en": "YANG, Kemeng"},
+      "role": {"ja": "特別研究学生（鄭州大学・修士課程2年）", "en": "Special research student (Zhengzhou University, master’s year 2)"},
+      "research": {"ja": null, "en": null},
+      "country": "CN",
+      "photo": null,
+      "period": "2024.08–2025.08"
+    },
+    {
+      "category": "masters",
+      "name": {"ja": "小川 明秀", "en": null},
+      "role": {"ja": "博士前期課程2年", "en": "Master’s student, year 2"},
+      "research": {"ja": null, "en": null},
+      "country": "JP",
+      "photo": null
+    },
+    {
+      "category": "masters",
+      "name": {"ja": "国吉 洸矢", "en": "Koya Kuniyoshi"},
+      "role": {"ja": "博士前期課程2年", "en": "Master’s student, year 2"},
+      "research": {"ja": "Ti結晶の強化機構のTEM観察", "en": "TEM study of strengthening mechanisms in titanium crystals"},
+      "country": "JP",
+      "photo": null
+    },
+    {
+      "category": "masters",
+      "name": {"ja": "宇野 温紀", "en": null},
+      "role": {"ja": "博士前期課程2年", "en": "Master’s student, year 2"},
+      "research": {"ja": null, "en": null},
+      "country": null,
+      "photo": null
+    },
+    {
+      "category": "other",
+      "name": {"ja": "Raihana Toma", "en": "Raihana Toma"},
+      "role": {"ja": null, "en": null},
+      "research": {"ja": "偏光顕微鏡とTEMによるα-In₂Se₃の構造解析", "en": "Structural analysis of α-In₂Se₃ by polarized optical microscopy and TEM"},
+      "country": "BD",
+      "photo": null
+    },
+    {
+      "category": "other",
+      "name": {"ja": "粟森 崇太", "en": "Sota Awamori"},
+      "role": {"ja": null, "en": null},
+      "research": {"ja": "Si/SiGe歪み超格子界面の定量STEM解析", "en": "Quantitative STEM analysis of strained Si/SiGe superlattice interfaces"},
+      "country": "JP",
+      "photo": null
+    },
+    {
+      "category": "other",
+      "name": {"ja": "JIA, Jiqiang（贾纪强）", "en": "JIA, Jiqiang"},
+      "role": {"ja": "西安理工大学 准教授", "en": "Associate professor, Xi’an University of Technology"},
+      "research": {"ja": null, "en": null},
+      "country": "CN",
+      "photo": null,
+      "period": "2023.02–2024.02"
+    },
+    {
+      "category": "doctoral",
+      "name": {"ja": "CHEN, Tongmin（陳 桐民）", "en": "CHEN, Tongmin"},
+      "role": {"ja": "博士課程修了", "en": "Doctoral alumnus"},
+      "research": {"ja": "二軸傾斜TEMホルダーの開発と薄膜シリコンのナノインデンテーション観察", "en": "Double-tilt TEM holder development and nanoindentation imaging of silicon thin films"},
+      "country": "CN",
+      "photo": null,
+      "period": "2017.04–2023.03"
+    },
+    {
+      "category": "other",
+      "name": {"ja": "LIN, Fan（林 凡）", "en": "LIN, Fan"},
+      "role": {"ja": null, "en": null},
+      "research": {"ja": "焼鈍温度によるメタチタン酸の構造変化のTEM観察", "en": "TEM imaging of structural changes in metatitanic acid with annealing temperature"},
+      "country": "CN",
+      "photo": null
+    },
+    {
+      "category": "doctoral",
+      "name": {"ja": "ZHANG, Yuanhao（張 元昊）", "en": "ZHANG, Yuanhao"},
+      "role": {"ja": "博士後期課程1年", "en": "Doctoral student, year 1"},
+      "research": {"ja": null, "en": null},
+      "country": "CN",
+      "photo": null
+    },
+    {
+      "category": "doctoral",
+      "name": {"ja": "LIU, Chunmeng（刘 春萌）", "en": "LIU, Chunmeng"},
+      "role": {"ja": "博士課程修了", "en": "Doctoral alumnus"},
+      "research": {"ja": "自立グラフェンナノリボンの構造と電気伝導の関係のその場TEM計測", "en": "In situ TEM of structure-dependent electrical conductance in suspended graphene nanoribbons"},
+      "country": "CN",
+      "photo": null,
+      "period": "2017.10–2022.07"
+    },
+    {
+      "category": "doctoral",
+      "name": {"ja": "ZHANG, Jiaqi（张 家奇）", "en": "ZHANG, Jiaqi"},
+      "role": {"ja": "博士課程修了・客員研究員", "en": "Doctoral alumnus and visiting researcher"},
+      "research": {"ja": "水晶振動子を用いたその場TEMによる原子スケール力学計測", "en": "In situ TEM measurements of atomic-scale mechanics using a quartz resonator"},
+      "country": "CN",
+      "photo": null,
+      "period": "2017.10–2022.07 / 2024.08–2025.08"
+    },
+    {
+      "category": "other",
+      "name": {"ja": "YANG, Tingting（杨婷婷）", "en": "YANG, Tingting"},
+      "role": {"ja": null, "en": null},
+      "research": {"ja": "TEM-MCBJ法の開発と半導体ナノワイヤのピエゾ抵抗計測", "en": "TEM-MCBJ development and piezoresistivity measurements in semiconductor nanowires"},
+      "country": "CN",
+      "photo": null
+    },
+    {
+      "category": "other",
+      "name": {"ja": "髙木 佑磨", "en": "Yuma Takagi"},
+      "role": {"ja": null, "en": null},
+      "research": {"ja": "全固体電池内のイオン伝導を可視化するオペランド顕微計測", "en": "Operando microscopy to visualize ionic conduction in all-solid-state batteries"},
+      "country": "JP",
+      "photo": null
+    },
+    {
+      "category": "other",
+      "name": {"ja": "向濱 晃正", "en": "Kosei Mukohama"},
+      "role": {"ja": null, "en": null},
+      "research": {"ja": null, "en": null},
+      "country": "JP",
+      "photo": null
+    },
+    {
+      "category": "doctoral",
+      "name": {"ja": "XIE, Lilin（谢 立林）", "en": "XIE, Lilin"},
+      "role": {"ja": "博士課程修了", "en": "Doctoral alumnus"},
+      "research": {"ja": "MoS₂層の物性の歪み依存性のその場TEM観察", "en": "In situ TEM study of strain-dependent properties of MoS₂ layers"},
+      "country": "CN",
+      "photo": null,
+      "period": "2018.10–2021.12"
+    },
+    {
+      "category": "other",
+      "name": {"ja": "張 暁賓", "en": "Xiaobin Zhang"},
+      "role": {"ja": "博士", "en": "PhD"},
+      "research": {"ja": "二次元材料のTEM位相イメージングとグラフェンの電気伝導", "en": "TEM phase imaging of two-dimensional materials and electrical conductance of graphene"},
+      "country": null,
+      "photo": "photos/xiaobin-zhang.jpg",
+      "period": "2016.04–2019.03"
+    },
+    {
+      "category": "doctoral",
+      "name": {"ja": "CHIEW, Yi Ling（招 宜伶）", "en": "CHIEW, Yi Ling"},
+      "role": {"ja": "博士課程修了", "en": "Doctoral alumna"},
+      "research": {"ja": "FeₓTiS₂のFe原子配列と磁気特性", "en": "Iron ordering and magnetic properties in FeₓTiS₂"},
+      "country": "MY",
+      "photo": null,
+      "period": "2017.04–2021.03"
+    },
+    {
+      "category": "researchers",
+      "name": {"ja": "ZHAO, Lei", "en": "ZHAO, Lei"},
+      "role": {"ja": "研究員（上海交通大学）", "en": "Researcher, Shanghai Jiao Tong University"},
+      "research": {"ja": null, "en": null},
+      "country": null,
+      "photo": "photos/lei-zhao.jpg",
+      "period": "2017.10–2018.10"
+    },
+    {
+      "category": "other",
+      "name": {"ja": "LI, Lei", "en": "LI, Lei"},
+      "role": {"ja": "西安理工大学 教授", "en": "Professor, Xi’an University of Technology"},
+      "research": {"ja": null, "en": null},
+      "country": null,
+      "photo": "photos/lei-li.jpg",
+      "period": "2017.09–2018.08"
+    },
+    {
+      "category": "doctoral",
+      "name": {"ja": "石塚 慧介", "en": "Keisuke Ishizuka"},
+      "role": {"ja": "博士課程修了", "en": "Doctoral alumnus"},
+      "research": {"ja": "水晶振動子力センサーを組み込んだその場TEMによる金ナノ接点の力学特性計測", "en": "In situ TEM measurements of gold nanocontact mechanics with a quartz resonator force sensor"},
+      "country": "JP",
+      "photo": null
+    },
+    {
+      "category": "other",
+      "name": {"ja": "藤嶋 紘充", "en": "Hiromitsu Fujishima"},
+      "role": {"ja": null, "en": null},
+      "research": {"ja": "TEM-STMによるシリコンナノ接点のその場電気伝導計測", "en": "In situ TEM-STM measurement of electrical transport across silicon nanocontacts"},
+      "country": "JP",
+      "photo": null
+    },
+    {
+      "category": "other",
+      "name": {"ja": "福本 航大", "en": "Koudai Fukumoto"},
+      "role": {"ja": null, "en": null},
+      "research": {"ja": "GaSeナノリボンの電気伝導のその場TEM計測", "en": "In situ TEM measurement of electrical transport in GaSe nanoribbons"},
+      "country": "JP",
+      "photo": null
+    },
+    {
+      "category": "other",
+      "name": {"ja": "河村 惟友", "en": "Yuito Kawamura"},
+      "role": {"ja": null, "en": null},
+      "research": {"ja": "TEMによるメタチタン酸の構造解析", "en": "TEM structural analysis of metatitanic acid"},
+      "country": "JP",
+      "photo": null
+    },
+    {
+      "category": "other",
+      "name": {"ja": "本田 航一朗", "en": "Koichiro Honda"},
+      "role": {"ja": null, "en": null},
+      "research": {"ja": "水晶振動子力センサーを用いたTEMによる金ナノ接点のせん断弾性率計測", "en": "TEM measurement of gold nanocontact shear modulus using a quartz force sensor"},
+      "country": "JP",
+      "photo": null
+    },
+    {
+      "category": "other",
+      "name": {"ja": "塩澤 大輝", "en": "Taiki Shiozawa"},
+      "role": {"ja": null, "en": null},
+      "research": {"ja": "SEM用電気化学セルの開発とリチウムイオン電池のその場計測", "en": "Electrochemical cell development for in situ SEM of lithium-ion batteries"},
+      "country": "JP",
+      "photo": null
+    },
+    {
+      "category": "other",
+      "name": {"ja": "細川 嵩道", "en": "Takamichi Hosokawa"},
+      "role": {"ja": null, "en": null},
+      "research": {"ja": "水晶振動子を組み込んだTEMホルダーによる金ナノ接点の力学特性計測", "en": "Measuring gold nanocontact mechanics with a quartz resonator integrated into a TEM holder"},
+      "country": "JP",
+      "photo": null
+    },
+    {
+      "category": "other",
+      "name": {"ja": "大久保 諒", "en": "Ryo Okubo"},
+      "role": {"ja": null, "en": null},
+      "research": {"ja": "自立グラフェンナノリボンデバイスの作製", "en": "Fabrication of suspended graphene nanoribbon devices"},
+      "country": "JP",
+      "photo": null
+    },
+    {
+      "category": "other",
+      "name": {"ja": "黒田 雄貴", "en": "Yuki Kuroda"},
+      "role": {"ja": null, "en": null},
+      "research": {"ja": "TEM-STMホルダーによるシリコンナノワイヤの評価", "en": "Characterization of silicon nanowires with a TEM-STM holder"},
+      "country": "JP",
+      "photo": null
+    },
+    {
+      "category": "other",
+      "name": {"ja": "小堀 雄稀", "en": "Yuki Kobori"},
+      "role": {"ja": null, "en": null},
+      "research": {"ja": "超高真空TEM内での周波数変調力計測による金ナノ接点のヤング率の方位依存性の解析", "en": "Orientation dependence of Young’s modulus in gold nanocontacts using frequency-modulated force measurements in ultrahigh-vacuum TEM"},
+      "country": "JP",
+      "photo": null
+    },
+    {
+      "category": "other",
+      "name": {"ja": "CHEN, Xin", "en": "CHEN, Xin"},
+      "role": {"ja": null, "en": null},
+      "research": {"ja": "アルミ箔の孔食のオペランドSEM観察に向けた窒化シリコン膜チップの作製", "en": "Silicon nitride membrane chips for operando SEM of pitting corrosion in aluminum foil"},
+      "country": "CN",
+      "photo": null
+    },
+    {
+      "category": "masters",
+      "name": {"ja": "水谷 加奈子", "en": "Kanako Mizutani"},
+      "role": {"ja": "修士課程修了", "en": "Master’s alumna"},
+      "research": {"ja": "グラフェンナノリボンの電気伝導を測るデバイスとTEMホルダーの開発", "en": "Nanodevice and TEM holder development for measuring graphene nanoribbon transport"},
+      "country": "JP",
+      "photo": null
+    },
+    {
+      "category": "masters",
+      "name": {"ja": "HE, Gada", "en": "HE, Gada"},
+      "role": {"ja": "修士課程修了", "en": "Master’s alumnus"},
+      "research": {"ja": "その場SEM用電気化学セルの開発", "en": "Electrochemical cell development for in situ SEM"},
+      "country": "CN",
+      "photo": null
+    },
+    {
+      "category": "other",
+      "name": {"ja": "村上 拓", "en": null},
+      "role": {"ja": "金沢大学 新井研究室", "en": "Arai Laboratory, Kanazawa University"},
+      "research": {"ja": "TEM-AFMによるナノ接点の力学特性の解析（仮）", "en": "TEM-AFM analysis of nanocontact mechanics (tentative)"},
+      "country": "JP",
+      "photo": null
+    },
+    {
+      "category": "other",
+      "name": {"ja": "橋本 遼太", "en": null},
+      "role": {"ja": "金沢大学 新井研究室", "en": "Arai Laboratory, Kanazawa University"},
+      "research": {"ja": "金ナノ接点の電気伝導と力学特性の相関", "en": "Correlation between electrical transport and mechanical properties in gold nanocontacts"},
+      "country": "JP",
+      "photo": null
+    },
+    {
+      "category": "other",
+      "name": {"ja": "CHEN, Xueting", "en": "CHEN, Xueting"},
+      "role": {"ja": "短期留学生（西安理工大学）", "en": "Visiting student (Xi’an University of Technology)"},
+      "research": {"ja": null, "en": null},
+      "country": "CN",
+      "photo": null
+    },
+    {
+      "category": "researchers",
+      "name": {"ja": "Tara Prasad Mishra", "en": "Tara Prasad Mishra"},
+      "role": {"ja": "客員研究員", "en": "Visiting researcher"},
+      "research": {"ja": "熱電材料の原子分解能STEM観察", "en": "Atomic-resolution STEM of thermoelectric materials"},
+      "country": null,
+      "photo": "photos/tara-prasad-mishra.jpg"
+    },
+    {
+      "category": "researchers",
+      "name": {"ja": "Amer Hassan", "en": "Amer Hassan"},
+      "role": {"ja": "研究員", "en": "Researcher"},
+      "research": {"ja": "TEM・透過電子回折による有機薄膜の構造解析", "en": "TEM and transmission electron diffraction of organic thin films"},
+      "country": "EG",
+      "photo": "photos/amer-hassan.jpg"
+    },
+    {
+      "category": "other",
+      "name": {"ja": "金 秀鉉", "en": null},
+      "role": {"ja": "サムスン電子", "en": "Samsung Electronics"},
+      "research": {"ja": null, "en": null},
+      "country": null,
+      "photo": "photos/kim.jpg"
+    },
+    {
+      "category": "other",
+      "name": {"ja": "李 少淵", "en": null},
+      "role": {"ja": "サムスン電子", "en": "Samsung Electronics"},
+      "research": {"ja": null, "en": null},
+      "country": null,
+      "photo": "photos/lee.jpg"
+    },
+    {
+      "category": "other",
+      "name": {"ja": "高柳 邦夫", "en": "Kunio Takayanagi"},
+      "role": {"ja": "東京工業大学 名誉教授", "en": "Professor emeritus, Tokyo Institute of Technology"},
+      "research": {"ja": null, "en": null},
+      "country": null,
+      "photo": null
+    },
+    {
+      "category": "other",
+      "name": {"ja": "谷城 康眞", "en": null},
+      "role": {"ja": "東京工業大学 助教", "en": "Assistant professor, Tokyo Institute of Technology"},
+      "research": {"ja": null, "en": null},
+      "country": null,
+      "photo": null
+    },
+    {
+      "category": "other",
+      "name": {"ja": "田中 崇之", "en": null},
+      "role": {"ja": "名城大学 准教授", "en": "Associate professor, Meijo University"},
+      "research": {"ja": null, "en": null},
+      "country": null,
+      "photo": null
+    }
+  ]
+}
